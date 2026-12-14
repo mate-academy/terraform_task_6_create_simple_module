@@ -1,4 +1,3 @@
-# 1. Який провайдер завантажити
 terraform {
   required_providers {
     azurerm = {
@@ -9,8 +8,14 @@ terraform {
 
 }
 
+variable "subscription_id" {
+  type        = string
+  description = "Subscription ID"
+}
+
 provider "azurerm" {
   features {}
+  subscription_id = var.subscription_id
 }
 
 module "resource_group_storage" {
