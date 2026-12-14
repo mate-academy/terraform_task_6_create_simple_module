@@ -17,6 +17,6 @@ module "resource_group_storage" {
   source  = "Eugene456/resource_group_storage/azurerm"
   version = "1.0.0"
 
-  storage_account_name = "yevhenii6789"
+  storage_account_name    = "yevhenii6789"
   resource_group_location = "East US"
 }
